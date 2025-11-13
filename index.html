@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Product list with cart</title>
+  </head>
+  <body>
+    <main>
+      <section class="main-section">
+        <section class="heading">
+          <h1>Desserts</h1>
+        </section>
+
+        <section class="products">
+          <!--Waffle-->
+          <div class="product waffle">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-waffle-desktop.jpg"
+                alt="waffle"
+                class="product-photo"
+              />
+              <button id="waffle" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Waffle</p>
+              <h3>Waffle with Berries</h3>
+              <p class="product-price">$6.50</p>
+            </div>
+          </div>
+
+          <!--Creme-brulee-->
+          <div class="product creme-brulee">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-creme-brulee-desktop.jpg"
+                alt="creme-brulee"
+                class="product-photo"
+              />
+              <button id="creme-brulee" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Crème Brûlée</p>
+              <h3>Vanilla Bean Crème Brûlée</h3>
+              <p class="product-price">$7.00</p>
+            </div>
+          </div>
+
+          <!--Macaron-->
+          <div class="product macaron">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-macaron-desktop.jpg"
+                alt="macaron"
+                class="product-photo"
+              />
+              <button id="macaron" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Macaron</p>
+              <h3>Macaron Mix of Five</h3>
+              <p class="product-price">$8.00</p>
+            </div>
+          </div>
+
+          <!--Tiramisu-->
+          <div class="product tiramisu">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-tiramisu-desktop.jpg"
+                alt="tiramisu"
+                class="product-photo"
+              />
+              <button id="tiramisu" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Tiramisu</p>
+              <h3>Classic Tiramisu</h3>
+              <p class="product-price">$5.50</p>
+            </div>
+          </div>
+
+          <!--Backlava-->
+          <div class="product backlava">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-baklava-desktop.jpg"
+                alt="baklava"
+                class="product-photo"
+              />
+              <button id="baklava" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Baklava</p>
+              <h3>Pistachio Baklava</h3>
+              <p class="product-price">$4.00</p>
+            </div>
+          </div>
+
+          <!--Pie-->
+          <div class="product pie">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-meringue-desktop.jpg"
+                alt="pie"
+                class="product-photo"
+              />
+              <button id="pie" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Pie</p>
+              <h3>Lemon Meringue Pie</h3>
+              <p class="product-price">$5.00</p>
+            </div>
+          </div>
+
+          <!--Cake-->
+          <div class="product cake">
+            <div class="img-section">
+              <img src="./assets/images/image-cake-desktop.jpg" alt="cake" class="product-photo"/>
+              <button id="cake" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Cake</p>
+              <h3>Red Velvet Cake</h3>
+              <p class="product-price">$4.50</p>
+            </div>
+          </div>
+
+          <!--Brownie-->
+          <div class="product brownie">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-brownie-desktop.jpg"
+                alt="brownie"
+                class="product-photo"
+              />
+              <button id="brownie" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Brownie</p>
+              <h3>Salted Caramel Brownie</h3>
+              <p class="product-price">$5.50</p>
+            </div>
+          </div>
+          <!--Panne cotta-->
+          <div class="product panna-cotta">
+            <div class="img-section">
+              <img
+                src="./assets/images/image-panna-cotta-desktop.jpg"
+                alt="panna-cotta"
+                class="product-photo"
+              />
+              <button id="panna-cotta" class="add-to-cart">
+                <img src="./assets/images/icon-add-to-cart.svg" alt="add" />
+                <p>Add to Cart</p>
+              </button>
+              <div class="increment_decrement hidden">
+                <img
+                  src="./assets/images/icon-decrement-quantity.svg"
+                  alt="decrease"
+                  id="decrement"
+                />
+                <p id="quantity"></p>
+                <img
+                  src="./assets/images/icon-increment-quantity.svg"
+                  alt="increase"
+                  id="increment"
+                />
+              </div>
+            </div>
+            <div class="product-info">
+              <p>Panna Cotta</p>
+              <h3>Vanilla Panna Cotta</h3>
+              <p class="product-price">$6.50</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!--Cart section-->
+      <aside>
+        <h1 class="cart-count">
+          Your Cart (<span class="cart-quantity">0</span>)
+        </h1>
+        <div class="cart">
+          <div class="empty">
+            <img
+              src="./assets/images/illustration-empty-cart.svg"
+              alt="empty"
+            />
+            <p>Your added items will appear here</p>
+          </div>
+
+          <!-- Total and Confirmation section-->
+          <div class="confirm-section hidden">
+            <div class="flex-total">
+              <p>Order Total</p>
+              <h3 class="total"></h3>
+            </div>
+
+            <div class="carbon">
+              <img src="./assets/images/icon-carbon-neutral.svg" alt="" />
+              <p>This is a <span>carbon-neutral</span> delivery</p>
+            </div>
+
+            <button class="confirmation">Confirm Order</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <div class="overlay hidden"></div>
+
+    <section class="confirmation-modal hidden">
+      <img
+        src="./assets/images/icon-order-confirmed.svg"
+        alt="order-confirmed"
+      />
+      <h1>Order Confirmed</h1>
+
+      <p>We hope you enjoy your food!</p>
+
+      <div class="confirmed-orders"></div>
+
+      <button class="new-order">Start New Order</button>
+    </section>
+    <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Allen Enuma</a>.
+  </div>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
